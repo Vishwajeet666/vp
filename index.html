@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vishwajeet Deshmukh — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ░░ CLOUDS BACKGROUND ░░ -->
+  <div class="sky-bg" aria-hidden="true">
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="cloud cloud-3"></div>
+    <div class="cloud cloud-4"></div>
+    <div class="cloud cloud-5"></div>
+    <div class="cloud cloud-6"></div>
+  </div>
+
+  <!-- ░░ NAVBAR ░░ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <span class="brand-dot"></span>VD
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ░░ HERO ░░ -->
+  <section id="home" class="hero">
+    <div class="hero-inner">
+      <div class="hero-badge">✦ Engineering Student · ENTC</div>
+      <h1 class="hero-name">
+        Vishwajeet<br /><span class="accent-text">Deshmukh</span>
+      </h1>
+      <p class="hero-title">First Year ENTC Engineering Student</p>
+      <p class="hero-intro">
+        Passionate about electronics, programming, and building real-world projects.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-ghost">Get in Touch</a>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="avatar-ring">
+        <div class="avatar-inner">
+          <i class="fa-solid fa-microchip"></i>
+        </div>
+      </div>
+      <div class="orbit-dot dot-a"></div>
+      <div class="orbit-dot dot-b"></div>
+      <div class="orbit-dot dot-c"></div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ░░ ABOUT ░░ -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-label">01 / About Me</div>
+      <h2 class="section-title">Who I Am</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm a motivated first-year Electronics and Telecommunication Engineering student
+            with a strong interest in technology, innovation, and hands-on problem-solving.
+            I enjoy exploring the intersection of hardware and software — from building
+            embedded circuits to writing Python scripts that bring them to life.
+          </p>
+          <p>
+            Whether it's designing a water-level controller or simulating an automated
+            fire system, I believe the best learning happens when you build things that
+            matter in the real world.
+          </p>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-school"></i></div>
+            <div class="stat-value">89.03<span>%</span></div>
+            <div class="stat-label">SSC Marks</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="stat-value">75<span>%</span></div>
+            <div class="stat-label">HSC Marks</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-star"></i></div>
+            <div class="stat-value">7.2<span>/10</span></div>
+            <div class="stat-label">First Year SGPA</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-code"></i></div>
+            <div class="stat-value">3<span>+</span></div>
+            <div class="stat-label">Languages Known</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ SKILLS ░░ -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-label">02 / Skills</div>
+      <h2 class="section-title">What I Know</h2>
+      <div class="skills-layout">
+        <div class="lang-cards">
+          <div class="lang-card">
+            <div class="lang-icon c-icon">C</div>
+            <h3>C Language</h3>
+            <p>Procedural programming, memory management, microcontroller basics.</p>
+            <div class="progress-bar">
+              <div class="progress-fill" style="--pct:72%"></div>
+            </div>
+            <span class="pct-label">72%</span>
+          </div>
+          <div class="lang-card">
+            <div class="lang-icon py-icon"><i class="fa-brands fa-python"></i></div>
+            <h3>Python</h3>
+            <p>Scripting, automation, Raspberry Pi interfacing, basic data handling.</p>
+            <div class="progress-bar">
+              <div class="progress-fill" style="--pct:65%"></div>
+            </div>
+            <span class="pct-label">65%</span>
+          </div>
+          <div class="lang-card">
+            <div class="lang-icon html-icon"><i class="fa-brands fa-html5"></i></div>
+            <h3>HTML</h3>
+            <p>Semantic markup, web page structure, responsive design basics.</p>
+            <div class="progress-bar">
+              <div class="progress-fill" style="--pct:60%"></div>
+            </div>
+            <span class="pct-label">60%</span>
+          </div>
+        </div>
+        <div class="other-skills">
+          <h3 class="other-title">Also Familiar With</h3>
+          <div class="tag-cloud">
+            <span class="tag">Electronics Circuits</span>
+            <span class="tag">Arduino</span>
+            <span class="tag">Digital Logic</span>
+            <span class="tag">Sensors & Actuators</span>
+            <span class="tag">MS Office</span>
+            <span class="tag">Basic Linux</span>
+            <span class="tag">Problem Solving</span>
+            <span class="tag">Team Collaboration</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ PROJECTS ░░ -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-label">03 / Projects</div>
+      <h2 class="section-title">What I've Built</h2>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-num">01</div>
+          <div class="project-icon"><i class="fa-solid fa-water"></i></div>
+          <h3>Water Level Controller</h3>
+          <p>
+            An automated system using ultrasonic sensors and a microcontroller to
+            monitor water tank levels and control a pump relay — preventing overflow
+            and dry-running. Includes LED and buzzer indicators for real-time feedback.
+          </p>
+          <div class="project-tags">
+            <span>Embedded C</span>
+            <span>Sensors</span>
+            <span>Arduino</span>
+            <span>Relay</span>
+          </div>
+          <a href="#" class="project-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="project-card featured">
+          <div class="project-num">02</div>
+          <div class="project-icon"><i class="fa-solid fa-fire-extinguisher"></i></div>
+          <h3>Fire Extinguisher System</h3>
+          <p>
+            An intelligent fire detection and suppression system using flame and
+            temperature sensors. On detection, the system activates a servo-controlled
+            nozzle and triggers an alarm — designed for early intervention in enclosed spaces.
+          </p>
+          <div class="project-tags">
+            <span>Python</span>
+            <span>Servo Motor</span>
+            <span>Flame Sensor</span>
+            <span>IoT</span>
+          </div>
+          <a href="#" class="project-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ CONTACT ░░ -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-label">04 / Contact</div>
+      <h2 class="section-title">Let's Connect</h2>
+      <p class="contact-sub">
+        I'm always open to learning opportunities, collaborations, and exciting projects.
+        Reach out and let's build something together!
+      </p>
+      <div class="contact-cards">
+        <a href="mailto:vishwajeet@example.com" class="contact-card">
+          <div class="cc-icon"><i class="fa-solid fa-envelope"></i></div>
+          <div class="cc-info">
+            <span class="cc-label">Email</span>
+            <span class="cc-value">vishwajeet@example.com</span>
+          </div>
+        </a>
+        <a href="tel:+910000000000" class="contact-card">
+          <div class="cc-icon"><i class="fa-solid fa-phone"></i></div>
+          <div class="cc-info">
+            <span class="cc-label">Phone</span>
+            <span class="cc-value">+91 00000 00000</span>
+          </div>
+        </a>
+        <a href="https://github.com/" target="_blank" class="contact-card">
+          <div class="cc-icon"><i class="fa-brands fa-github"></i></div>
+          <div class="cc-info">
+            <span class="cc-label">GitHub</span>
+            <span class="cc-value">github.com/vishwajeet</span>
+          </div>
+        </a>
+        <a href="https://linkedin.com/" target="_blank" class="contact-card">
+          <div class="cc-icon"><i class="fa-brands fa-linkedin"></i></div>
+          <div class="cc-info">
+            <span class="cc-label">LinkedIn</span>
+            <span class="cc-value">linkedin.com/in/vishwajeet</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="footer">
+    <div class="footer-cloud" aria-hidden="true">
+      <div class="fc fc1"></div>
+      <div class="fc fc2"></div>
+      <div class="fc fc3"></div>
+    </div>
+    <p>© 2025 Vishwajeet Deshmukh · Crafted with <span class="heart">♥</span> &amp; curiosity</p>
+  </footer>
+
+  <script>
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    // Hamburger menu
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.querySelector('.nav-links');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+      hamburger.classList.toggle('active');
+    });
+    document.querySelectorAll('.nav-links a').forEach(a => {
+      a.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        hamburger.classList.remove('active');
+      });
+    });
+
+    // Scroll reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          // Animate progress bars when skills section visible
+          if (e.target.classList.contains('skills-section')) {
+            document.querySelectorAll('.progress-fill').forEach(bar => {
+              bar.style.width = bar.style.getPropertyValue('--pct') ||
+                getComputedStyle(bar).getPropertyValue('--pct');
+            });
+          }
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.section, .stat-card, .lang-card, .project-card, .contact-card').forEach(el => {
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>
